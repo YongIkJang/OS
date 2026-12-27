@@ -1,0 +1,13 @@
+.DS_Store
+.vscode/
+*.obj
+*.o
+*.efi
+*.EFI
+*.fd
+*.img
+*.bak
+*.before-*
+Build/
+Conf/
+esp/
